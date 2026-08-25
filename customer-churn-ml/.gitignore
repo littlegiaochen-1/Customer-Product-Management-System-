@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# The source data is downloaded automatically from the documented IBM URL.
+data/raw/*.csv
+
+# Generated reports and images are reproducible by running src/train.py.
+outputs/*
+!outputs/.gitkeep
