@@ -1,0 +1,13 @@
+{
+  "raw_shape": [
+    7043,
+    21
+  ],
+  "modeling_shape": [
+    7043,
+    20
+  ],
+  "duplicate_customer_ids": 0,
+  "missing_total_charges": 11,
+  "churn_rate": 0.2653698707936959
+}

@@ -1,8 +1,8 @@
-matplotlib
-numpy
-pandas
-scikit-learn
-scipy
-seaborn
-shap
-xgboost
+matplotlib==3.11.1
+numpy==2.5.2
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.1
+seaborn==0.13.2
+shap==0.52.0
+xgboost==3.4.1

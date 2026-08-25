@@ -160,6 +160,32 @@ shap_feature_importance.png
 
 简历和面试只能引用 `final_test_metrics.json` 中实际生成的测试结果，不应使用示例数字。
 
+## 本次可复现实验结果 / Reproduced results
+
+环境：Python 3.12.3，依赖版本见 `requirements.txt`。
+
+五折交叉验证结果：
+
+| Model | Mean ROC-AUC | Mean F1 | Mean Recall | Mean Precision |
+|---|---:|---:|---:|---:|
+| XGBoost | 0.8462 | 0.6306 | 0.7953 | 0.5224 |
+| Logistic Regression | 0.8459 | 0.6279 | 0.8013 | 0.5165 |
+| Random Forest | 0.8442 | 0.6321 | 0.7645 | 0.5390 |
+
+代码按照“平均交叉验证 ROC-AUC 最高”的预设规则选择 XGBoost。XGBoost 与 Logistic Regression 的差距只有约 0.0003，小于折间波动，因此不能据此声称 XGBoost 明显优于其他模型。
+
+训练集折外预测选出的阈值为 0.5505。最终独立测试集结果为：
+
+```text
+ROC-AUC:  0.8467
+Accuracy: 0.7608
+Precision: 0.5355
+Recall:    0.7460
+F1-score:  0.6235
+```
+
+These are held-out test results from the committed workflow, not target or example values. The previously discussed `0.84 ROC-AUC / 0.64 F1 / 72% recall` figures are not the exact outputs of this implementation.
+
 ## 面试回答 / Interview explanation
 
 ### Why not accuracy alone?

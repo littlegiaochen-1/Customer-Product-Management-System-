@@ -1,0 +1,46 @@
+feature,mean_abs_shap,mean_shap_direction
+categorical__Contract_Month-to-month,0.6141485,-0.09189017
+numeric__tenure,0.4610692,-0.108568236
+categorical__OnlineSecurity_No,0.26837647,-0.04728103
+numeric__MonthlyCharges,0.26599416,-0.121034116
+numeric__TotalCharges,0.20087256,-0.04852471
+categorical__InternetService_Fiber optic,0.19239193,-0.04281801
+categorical__PaymentMethod_Electronic check,0.18113297,-0.021799043
+categorical__TechSupport_No,0.17241909,-0.029669661
+categorical__Contract_Two year,0.16723433,-0.05820351
+categorical__MultipleLines_No,0.1371884,-0.025946429
+categorical__PaperlessBilling_No,0.09533391,-0.016595673
+categorical__StreamingMovies_Yes,0.077640295,-0.006817707
+categorical__OnlineBackup_No,0.066966295,-0.006034148
+categorical__InternetService_DSL,0.0605209,-0.00480919
+categorical__Dependents_No,0.060302094,-0.015695648
+categorical__StreamingTV_Yes,0.057792388,-0.005881554
+categorical__Contract_One year,0.04974009,-0.027147317
+numeric__SeniorCitizen,0.0493157,-0.0072750757
+categorical__PaperlessBilling_Yes,0.03538462,-0.0051534344
+categorical__gender_Female,0.02403437,-0.0036634733
+categorical__PaymentMethod_Mailed check,0.022130115,-0.011522275
+categorical__PhoneService_No,0.021185648,-0.0030427324
+categorical__TechSupport_Yes,0.018349867,-0.00122361
+categorical__OnlineSecurity_No internet service,0.01665854,-0.0054605235
+categorical__Partner_No,0.015920525,0.0007915387
+categorical__InternetService_No,0.014301601,-0.0019676962
+categorical__OnlineBackup_Yes,0.014230963,-0.0008195078
+categorical__StreamingTV_No,0.014040854,-0.0013501492
+categorical__PaymentMethod_Credit card (automatic),0.012196816,-0.004026024
+categorical__Partner_Yes,0.010861317,0.00087916787
+categorical__Dependents_Yes,0.009376098,-0.0027971133
+categorical__gender_Male,0.009205869,0.00019474361
+categorical__PaymentMethod_Bank transfer (automatic),0.008992236,-0.0013305098
+categorical__StreamingMovies_No,0.007781972,-0.0002098839
+categorical__MultipleLines_Yes,0.007227006,-0.00064392586
+categorical__DeviceProtection_Yes,0.0061344067,-0.0007189438
+categorical__OnlineSecurity_Yes,0.0049347123,-0.0007870235
+categorical__DeviceProtection_No,0.004877517,-0.0012361713
+categorical__PhoneService_Yes,0.0047426373,-0.0011063493
+categorical__OnlineBackup_No internet service,0.0,0.0
+categorical__MultipleLines_No phone service,0.0,0.0
+categorical__TechSupport_No internet service,0.0,0.0
+categorical__DeviceProtection_No internet service,0.0,0.0
+categorical__StreamingMovies_No internet service,0.0,0.0
+categorical__StreamingTV_No internet service,0.0,0.0
