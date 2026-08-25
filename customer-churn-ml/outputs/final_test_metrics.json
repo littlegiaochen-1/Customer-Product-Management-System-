@@ -1,0 +1,22 @@
+{
+  "selection_rule": "highest mean five-fold CV ROC-AUC",
+  "selected_model": "XGBoost",
+  "threshold_rule": "maximum F1 on out-of-fold training predictions",
+  "out_of_fold_f1_at_selected_threshold": 0.6345881686946717,
+  "test_at_default_threshold": {
+    "threshold": 0.5,
+    "roc_auc": 0.8466609832338732,
+    "accuracy": 0.7494677075940384,
+    "precision": 0.5185185185185185,
+    "recall": 0.786096256684492,
+    "f1": 0.6248671625929861
+  },
+  "test_at_selected_threshold": {
+    "threshold": 0.550541341304779,
+    "roc_auc": 0.8466609832338732,
+    "accuracy": 0.7608232789212207,
+    "precision": 0.5355086372360844,
+    "recall": 0.7459893048128342,
+    "f1": 0.623463687150838
+  }
+}
